@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editkaro.in – Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER SECTION -->
+    <header>
+        <h1>Editkaro.in – Portfolio</h1>
+        <p>Showcasing Short-form, Long-form, Gaming, Football, E-commerce Ads, Documentary, Color Grading, Anime & Ad Videos</p>
+    </header>
+
+    <!-- SEARCH + FILTER CONTROLS -->
+    <section class="controls">
+        <input type="text" id="searchInput" placeholder="Search videos...">
+
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="short">Short-form</button>
+            <button class="filter-btn" data-category="long">Long-form</button>
+            <button class="filter-btn" data-category="gaming">Gaming</button>
+            <button class="filter-btn" data-category="football">Football</button>
+            <button class="filter-btn" data-category="ecommerce">E-commerce</button>
+            <button class="filter-btn" data-category="documentary">Documentary</button>
+            <button class="filter-btn" data-category="colorgrading">Color Grading</button>
+            <button class="filter-btn" data-category="anime">Anime</button>
+            <button class="filter-btn" data-category="ads">Ads</button>
+        </div>
+    </section>
+
+    <!-- VIDEO GRID -->
+    <section class="video-grid" id="videoGrid">
+
+        <!-- Short-form -->
+        <div class="video-card" data-category="short">
+            <img src="assets/thumbnails/short1.png" alt="">
+            <h3>Short-form Edit</h3>
+            <button onclick="openModal('assets/videos/short1.mp4')">Play</button>
+        </div>
+
+        <!-- Long-form -->
+        <div class="video-card" data-category="long">
+            <img src="assets/thumbnails/long1.png" alt="">
+            <h3>Long-form Edit</h3>
+            <button onclick="openModal('assets/videos/long1.mp4')">Play</button>
+        </div>
+
+        <!-- Gaming -->
+        <div class="video-card" data-category="gaming">
+            <img src="assets/thumbnails/gaming1.png" alt="">
+            <h3>Gaming Edit</h3>
+            <button onclick="openModal('assets/videos/gaming1.mp4')">Play</button>
+        </div>
+
+        <!-- Football -->
+        <div class="video-card" data-category="football">
+            <img src="assets/thumbnails/football1.png" alt="">
+            <h3>Football Edit</h3>
+            <button onclick="openModal('assets/videos/football1.mp4')">Play</button>
+        </div>
+
+        <!-- E-commerce -->
+        <div class="video-card" data-category="ecommerce">
+            <img src="assets/thumbnails/ecom1.png" alt="">
+            <h3>E-commerce Ad</h3>
+            <button onclick="openModal('assets/videos/ecom1.mp4')">Play</button>
+        </div>
+
+        <!-- Documentary -->
+        <div class="video-card" data-category="documentary">
+            <img src="assets/thumbnails/doc1.png" alt="">
+            <h3>Documentary Edit</h3>
+            <button onclick="openModal('assets/videos/doc1.mp4')">Play</button>
+        </div>
+
+        <!-- Color Grading -->
+        <div class="video-card" data-category="colorgrading">
+            <img src="assets/thumbnails/color1.png" alt="">
+            <h3>Color Grading</h3>
+            <button onclick="openModal('assets/videos/color1.mp4')">Play</button>
+        </div>
+
+        <!-- Anime -->
+        <div class="video-card" data-category="anime">
+            <img src="assets/thumbnails/anime1.png" alt="">
+            <h3>Anime Edit</h3>
+            <button onclick="openModal('assets/videos/anime1.mp4')">Play</button>
+        </div>
+
+        <!-- Ads -->
+        <div class="video-card" data-category="ads">
+            <img src="assets/thumbnails/ads1.png" alt="">
+            <h3>Video Advertisement</h3>
+            <button onclick="openModal('assets/videos/ads1.mp4')">Play</button>
+        </div>
+    </section>
+
+    <!-- MODAL VIDEO POPUP -->
+    <div id="modal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <video id="modalVideo" controls></video>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
